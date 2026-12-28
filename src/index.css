@@ -1,0 +1,81 @@
+:root {
+  --red: #ce2c4e;
+  --yellow: #f1d935;
+}
+
+body {
+  background-color: oklch(96.7% 0.003 264.542);
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.arrows {
+  padding: 0 10px;
+  gap: 10px;
+  display: flex;
+}
+
+.arrow {
+  border: 0;
+  background-color: transparent;
+  font-size: 40px;
+  cursor: pointer;
+  text-align: center;
+  width: 50px;
+  height: 50px;
+  top: -2px;
+  position: relative;
+}
+
+.arrow-red {
+  color: var(--red);
+}
+
+.arrow-yellow{
+  color: var(--yellow);
+}
+
+.arrow:hover {
+  top: -8px;
+  font-size: 45px;
+}
+
+.arrow:active {
+  top: -5px;
+  font-size: 45px;
+}
+
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #0067d0;
+  padding: 10px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.cell {
+  width: 50px;
+  height: 50px;
+  background-color: #fff;
+  box-shadow: inset -2px -3px 2px 0px rgba(0,0,0, 0.2);
+  border-radius: 100%;
+}
+
+.cell-yellow {
+  background-color: var(--yellow);
+}
+
+.cell-red {
+  background-color: var(--red);
+}
